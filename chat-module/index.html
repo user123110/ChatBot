@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressive Chat Module</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="bot-avatar">
+                <div class="status-indicator"></div>
+            </div>
+            <div class="header-info">
+                <h3>ChatBot AI</h3>
+                <span class="status">Online</span>
+            </div>
+            <div class="theme-toggle">
+                <button id="themeBtn" aria-label="Toggle theme">
+                    <span class="sun"></span>
+                    <span class="moon"></span>
+                </button>
+            </div>
+        </div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="message bot-message intro-message">
+                <div class="message-content">
+                    👋 Hello! I'm your AI assistant. Ask me about greetings or programming questions!
+                </div>
+            </div>
+        </div>
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <input type="text" id="messageInput" placeholder="Type your message here..." autocomplete="off">
+                <button id="sendBtn">
+                    <span class="send-icon">➤</span>
+                </button>
+            </div>
+            <div class="quick-buttons">
+                <button class="quick-btn" data-message="Hello!">Hello!</button>
+                <button class="quick-btn" data-message="What is JavaScript?">JS?</button>
+                <button class="quick-btn" data-message="Explain closures">Closures</button>
+                <button class="quick-btn" data-message="How to center div?">CSS Flex</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
